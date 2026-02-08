@@ -1,0 +1,172 @@
+.main {
+  min-height: 100vh;
+  background: radial-gradient(circle at top, #fbf6ea, #f6f0e6 50%, #f2ebe0 100%);
+  padding: 3.5rem 6vw 5rem;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 28px;
+  padding: 3rem;
+  border: 1px solid rgba(188, 168, 120, 0.35);
+  box-shadow: 0 24px 48px rgba(43, 36, 22, 0.12);
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.4em;
+  font-size: 0.75rem;
+  color: #8b6b30;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.card h1 {
+  margin: 0 0 0.75rem 0;
+  color: #2b2416;
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-family: 'Playfair Display', Georgia, serif;
+}
+
+.subtitle {
+  margin: 0 0 2rem 0;
+  color: #5a4a33;
+}
+
+.emptyState {
+  margin-top: 2rem;
+  padding: 2rem;
+  border-radius: 20px;
+  background: #fdf8ef;
+  border: 1px solid rgba(188, 168, 120, 0.3);
+  text-align: center;
+}
+
+.orderDetails {
+  display: grid;
+  gap: 2rem;
+}
+
+.orderMeta {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1rem;
+}
+
+.orderMeta div {
+  background: #fdf8ef;
+  border-radius: 16px;
+  padding: 1rem;
+  border: 1px solid rgba(188, 168, 120, 0.3);
+  display: grid;
+  gap: 0.5rem;
+}
+
+.orderMeta span {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  color: #8b6b30;
+}
+
+.orderMeta strong {
+  color: #2b2416;
+}
+
+.items {
+  display: grid;
+  gap: 0.8rem;
+}
+
+.itemRow {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-bottom: 0.8rem;
+  border-bottom: 1px solid rgba(188, 168, 120, 0.3);
+}
+
+.itemName {
+  margin: 0;
+  color: #2b2416;
+  font-weight: 600;
+}
+
+.itemMeta {
+  font-size: 0.85rem;
+  color: #6d5a3c;
+}
+
+.itemPrice {
+  color: #8b6b30;
+  font-weight: 600;
+}
+
+.address {
+  background: #fdf8ef;
+  border-radius: 20px;
+  padding: 1.5rem;
+  border: 1px solid rgba(188, 168, 120, 0.3);
+}
+
+.address h2 {
+  margin: 0 0 0.8rem 0;
+  color: #2b2416;
+  font-family: 'Playfair Display', Georgia, serif;
+}
+
+.address p {
+  margin: 0 0 0.4rem 0;
+  color: #5a4a33;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.primaryButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.85rem 1.8rem;
+  border-radius: 999px;
+  background: #2b2416;
+  color: #fdfaf4;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.secondaryButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.85rem 1.8rem;
+  border-radius: 999px;
+  border: 1px solid rgba(43, 36, 22, 0.5);
+  color: #2b2416;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+@media (max-width: 600px) {
+  .main {
+    padding: 2.5rem 1.5rem 4rem;
+  }
+
+  .card {
+    padding: 2rem;
+  }
+}

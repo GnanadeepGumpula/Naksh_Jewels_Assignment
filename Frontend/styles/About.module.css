@@ -1,0 +1,109 @@
+/* 
+ * AI-Assisted Component: Created using v0.ai for structural scaffolding and logic.
+ * Refined by [Your Name].
+ */
+
+.main {
+  min-height: 100vh;
+  background: radial-gradient(circle at top, #fbf6ea, #f6f0e6 50%, #f2ebe0 100%);
+  padding: 3.5rem 6vw 5rem;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.hero {
+  margin-bottom: 3rem;
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.4em;
+  font-size: 0.75rem;
+  color: #8b6b30;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.title {
+  font-size: clamp(2.2rem, 4vw, 3.2rem);
+  font-weight: 700;
+  color: #2b2416;
+  margin: 0 0 1rem 0;
+  font-family: 'Playfair Display', Georgia, serif;
+}
+
+.intro {
+  font-size: 1.1rem;
+  color: #5a4a33;
+  margin: 0 0 2.5rem 0;
+  line-height: 1.6;
+}
+
+.section {
+  margin-bottom: 2rem;
+  padding-bottom: 2rem;
+  border-bottom: 1px solid rgba(188, 168, 120, 0.35);
+}
+
+.section:last-child {
+  border-bottom: none;
+}
+
+.section h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #2b2416;
+  margin: 0 0 1rem 0;
+  font-family: 'Playfair Display', Georgia, serif;
+}
+
+.section p {
+  font-size: 1rem;
+  color: #5a4a33;
+  line-height: 1.8;
+  margin: 0 0 0.5rem 0;
+}
+
+.values {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2.5rem;
+}
+
+.valueCard {
+  background: rgba(255, 255, 255, 0.85);
+  border-radius: 18px;
+  padding: 1.5rem;
+  border: 1px solid rgba(188, 168, 120, 0.35);
+  box-shadow: 0 16px 32px rgba(43, 36, 22, 0.08);
+}
+
+.valueCard h3 {
+  margin: 0 0 0.6rem 0;
+  font-family: 'Playfair Display', Georgia, serif;
+  color: #2b2416;
+}
+
+.valueCard p {
+  margin: 0;
+  color: #5a4a33;
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .main {
+    padding: 2.5rem 1.5rem 4rem;
+  }
+
+  .title {
+    font-size: 2rem;
+  }
+
+  .section h2 {
+    font-size: 1.3rem;
+  }
+}

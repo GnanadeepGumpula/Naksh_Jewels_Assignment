@@ -1,0 +1,72 @@
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.orb {
+  position: relative;
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 30% 30%, #fff4d6, #d6b16a 45%, #8b6b30 100%);
+  box-shadow: 0 12px 30px rgba(139, 107, 48, 0.3);
+  animation: float 2.6s ease-in-out infinite;
+}
+
+.gem {
+  position: absolute;
+  inset: 22px;
+  border-radius: 16px;
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.9), rgba(214, 177, 106, 0.8));
+  transform: rotate(45deg);
+  box-shadow: inset 0 0 12px rgba(255, 255, 255, 0.8);
+}
+
+.sparkle {
+  position: absolute;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.9), transparent 70%);
+  top: 12px;
+  right: 16px;
+  animation: sparkle 1.8s ease-in-out infinite;
+}
+
+.label {
+  margin: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.3em;
+  font-size: 0.7rem;
+  color: #8b6b30;
+  font-weight: 600;
+}
+
+@keyframes float {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+
+@keyframes sparkle {
+  0% {
+    opacity: 0.3;
+    transform: scale(0.8);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.1);
+  }
+  100% {
+    opacity: 0.3;
+    transform: scale(0.8);
+  }
+}

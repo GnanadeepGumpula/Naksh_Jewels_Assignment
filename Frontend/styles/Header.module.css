@@ -1,0 +1,238 @@
+/* 
+ * AI-Assisted Component: Created using v0.ai for structural scaffolding and logic.
+ * Refined by [Your Name].
+ */
+
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(250, 248, 243, 0.9);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(188, 168, 120, 0.35);
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1.25rem 2rem;
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 1rem;
+}
+
+.logo {
+  text-decoration: none;
+}
+
+.logoText {
+  font-size: 1.8rem;
+  font-weight: 900;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  margin: 0;
+  color: #2b2416;
+  font-family: 'Playfair Display', Georgia, serif;
+  position: relative;
+  display: inline-block;
+  animation: luxeGlow 3.5s ease-in-out infinite;
+}
+
+.logoText::after {
+  content: '';
+  position: absolute;
+  inset: -6px -12px;
+  background: radial-gradient(circle, rgba(214, 177, 106, 0.6), transparent 60%);
+  opacity: 0.6;
+  filter: blur(6px);
+  z-index: -1;
+  animation: sparkle 4s ease-in-out infinite;
+}
+
+.nav {
+  display: flex;
+  justify-content: center;
+  gap: 2.5rem;
+  align-items: center;
+}
+
+.nav a {
+  text-decoration: none;
+  color: #2b2416;
+  font-size: 0.9rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+.nav a::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  height: 2px;
+  width: 0;
+  background: linear-gradient(90deg, #8b6b30, #d6b16a);
+  transition: width 0.3s ease;
+}
+
+.nav a:hover {
+  color: #8b6b30;
+}
+
+.nav a:hover::after {
+  width: 100%;
+}
+
+.iconGroup {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.iconLink {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: 1px solid rgba(139, 107, 48, 0.3);
+  color: #8b6b30;
+  text-decoration: none;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.iconLink:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 16px rgba(43, 36, 22, 0.18);
+}
+
+.icon {
+  width: 18px;
+  height: 18px;
+}
+
+.badge {
+  position: absolute;
+  top: -6px;
+  right: -6px;
+  background-color: #8b6b30;
+  color: #fff;
+  font-size: 0.7rem;
+  font-weight: 700;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: pop 0.3s ease;
+}
+
+.menuButton {
+  display: none;
+  align-items: center;
+  gap: 0.75rem;
+  border: 1px solid rgba(139, 107, 48, 0.4);
+  background: transparent;
+  color: #2b2416;
+  padding: 0.6rem 0.8rem;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  cursor: pointer;
+}
+
+.menuIcon {
+  display: inline-flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.menuIcon span {
+  width: 18px;
+  height: 2px;
+  background: #2b2416;
+}
+
+.menuLabel {
+  font-weight: 600;
+}
+
+@keyframes pop {
+  0% {
+    transform: scale(0.85);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes luxeGlow {
+  0% {
+    text-shadow: 0 0 0 rgba(214, 177, 106, 0);
+  }
+  50% {
+    text-shadow: 0 0 12px rgba(214, 177, 106, 0.8);
+  }
+  100% {
+    text-shadow: 0 0 0 rgba(214, 177, 106, 0);
+  }
+}
+
+@keyframes sparkle {
+  0% {
+    transform: scale(0.9);
+    opacity: 0.3;
+  }
+  50% {
+    transform: scale(1.05);
+    opacity: 0.6;
+  }
+  100% {
+    transform: scale(0.9);
+    opacity: 0.3;
+  }
+}
+
+@media (max-width: 900px) {
+  .container {
+    grid-template-columns: auto auto auto;
+    padding: 1rem 1.25rem;
+  }
+
+  .menuButton {
+    display: inline-flex;
+  }
+
+  .nav {
+    position: absolute;
+    top: 72px;
+    left: 1rem;
+    right: 1rem;
+    flex-direction: column;
+    padding: 1.5rem;
+    border-radius: 16px;
+    background: rgba(250, 248, 243, 0.98);
+    box-shadow: 0 24px 60px rgba(42, 32, 19, 0.2);
+    border: 1px solid rgba(188, 168, 120, 0.35);
+    display: none;
+    z-index: 20;
+  }
+
+  .navOpen {
+    display: flex;
+  }
+}
+
+@media (max-width: 600px) {
+  .logoText {
+    font-size: 1.4rem;
+    letter-spacing: 0.2em;
+  }
+}
